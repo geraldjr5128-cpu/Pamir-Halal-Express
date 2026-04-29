@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pamir Halal Express | Halal Food Truck in Austin, TX</title>
+  <meta name="description" content="Pamir Halal Express is a halal food truck in Austin, Texas serving Central Asian and Middle Eastern street food like shawarma, plov, sambusa, manti, kebab, and more." />
+  <style>
+    :root { --bg:#fff8ed; --cream:#fff1d8; --dark:#1d1714; --muted:#6f5e52; --orange:#e86f2f; --red:#b93628; --gold:#f4bd4a; --green:#2f7d55; --white:#fff; --shadow:0 18px 45px rgba(49,28,16,.14); --radius:24px; }
+    *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth} body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--dark);line-height:1.6} a{color:inherit;text-decoration:none} .container{width:min(1120px,calc(100% - 38px));margin:0 auto}
+    .topbar{background:var(--dark);color:white;padding:10px 0;font-size:.92rem}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,248,237,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(29,23,20,.08)}nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:-.04em;font-size:1.18rem}.logo-mark{width:46px;height:46px;border-radius:16px;background:linear-gradient(135deg,var(--orange),var(--red));color:white;display:grid;place-items:center;font-size:1.3rem;box-shadow:0 10px 24px rgba(232,111,47,.28)}.navlinks{display:flex;align-items:center;gap:24px;color:var(--muted);font-weight:800;font-size:.94rem}.navlinks a:hover{color:var(--orange)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;min-height:48px;padding:0 22px;font-weight:950;transition:.2s ease;border:0;cursor:pointer;white-space:nowrap}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--orange);color:white;box-shadow:0 14px 28px rgba(232,111,47,.28)}.btn-secondary{background:white;color:var(--dark);border:1px solid rgba(29,23,20,.12);box-shadow:0 10px 24px rgba(29,23,20,.07)}
+    .hero{padding:76px 0 58px;overflow:hidden;position:relative}.hero:before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-160px;background:radial-gradient(circle,rgba(244,189,74,.42),transparent 68%);z-index:-1}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:white;border:1px solid rgba(29,23,20,.08);border-radius:999px;padding:8px 14px;color:var(--green);font-weight:950;box-shadow:0 8px 20px rgba(29,23,20,.06);margin-bottom:18px}h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:.95;letter-spacing:-.075em;margin-bottom:22px;max-width:760px}h1 span{color:var(--orange)}.hero p{color:var(--muted);font-size:1.14rem;max-width:640px;margin-bottom:28px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:650px}.trust-card{background:rgba(255,255,255,.8);border:1px solid rgba(29,23,20,.08);border-radius:18px;padding:16px;box-shadow:0 10px 24px rgba(29,23,20,.05)}.trust-card strong{display:block;font-size:1.1rem;line-height:1.1}.trust-card small{color:var(--muted);font-weight:800}
+    .hero-card{background:white;border-radius:34px;padding:18px;box-shadow:var(--shadow);border:1px solid rgba(29,23,20,.08);transform:rotate(1.25deg)}.food-photo{min-height:470px;border-radius:26px;background:linear-gradient(180deg,rgba(29,23,20,.04),rgba(29,23,20,.48)),url("https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1200&q=80") center/cover;position:relative;overflow:hidden}.photo-label{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-radius:22px;padding:18px;box-shadow:0 16px 36px rgba(0,0,0,.18)}.photo-label h3{font-size:1.25rem;margin-bottom:4px}.photo-label p{color:var(--muted);margin:0;font-size:.95rem}
+    section{padding:78px 0}.section-head{max-width:760px;margin-bottom:34px}.section-head.center{text-align:center;margin-left:auto;margin-right:auto}h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1;letter-spacing:-.06em;margin-bottom:14px}.section-head p{color:var(--muted);font-size:1.07rem}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.menu-card{background:white;border-radius:var(--radius);padding:23px;box-shadow:0 14px 34px rgba(29,23,20,.08);border:1px solid rgba(29,23,20,.08)}.menu-card .icon{width:50px;height:50px;border-radius:16px;background:var(--cream);display:grid;place-items:center;font-size:1.45rem;margin-bottom:15px}.menu-card h3{font-size:1.18rem;margin-bottom:6px}.menu-card p{color:var(--muted)}.price{color:var(--orange);font-weight:950;margin-top:10px;display:block}
+    .feature{background:var(--dark);color:white;border-radius:34px;padding:48px;display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;box-shadow:var(--shadow)}.feature p{color:rgba(255,255,255,.75)}.feature-list{display:grid;gap:14px}.feature-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:16px;font-weight:850}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{background:white;border-radius:var(--radius);padding:28px;border:1px solid rgba(29,23,20,.08);box-shadow:0 14px 34px rgba(29,23,20,.08)}.info-card h3{font-size:1.32rem;margin-bottom:10px}.info-card p,.info-card li{color:var(--muted)}.info-card ul{list-style:none;display:grid;gap:8px;margin-top:12px}.warning{background:#fff2d2;border:1px solid rgba(180,113,18,.18);border-radius:18px;padding:14px;margin-top:12px;color:#6e4610;font-weight:800}.cta{background:linear-gradient(135deg,var(--orange),var(--red));color:white;border-radius:34px;padding:50px;text-align:center;box-shadow:0 20px 50px rgba(185,54,40,.22)}.cta p{color:rgba(255,255,255,.82);max-width:680px;margin:0 auto 24px}.cta .btn{background:white;color:var(--red)}footer{padding:34px 0;color:var(--muted);border-top:1px solid rgba(29,23,20,.08)}footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:900px){.hero-grid,.feature,.info-grid{grid-template-columns:1fr}.menu-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.hero-card{transform:none}}@media(max-width:620px){.trust-row,.menu-grid{grid-template-columns:1fr}.hero{padding-top:50px}.food-photo{min-height:380px}.feature,.cta{padding:30px;border-radius:26px}h1{font-size:3rem}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>📍 13752 Research Boulevard, Austin, TX 78750</span><span>📞 Call: (512) 299-2024</span></div></div>
+  <header><nav class="container"><a href="#home" class="logo"><span class="logo-mark">🔥</span><span>Pamir Halal Express</span></a><div class="navlinks"><a href="#menu">Menu</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#visit">Visit</a></div><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Pamir%20Halal%20Express%2013752%20Research%20Boulevard%20Austin%20TX%2078750" target="_blank">Get Directions</a></nav></header>
+  <main id="home">
+    <section class="hero"><div class="container hero-grid"><div><div class="eyebrow">✅ Fresh • Authentic • Halal</div><h1>Bold Central Asian flavor, served <span>fresh from the truck.</span></h1><p>Pamir Halal Express brings the rich flavors of the Pamir mountains, Central Asia, and the Middle East to Austin with shawarma, plov, sambusa, manti, kebab, soup, tea, and more.</p><div class="hero-actions"><a class="btn btn-primary" href="#menu">View Menu</a><a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=Pamir%20Halal%20Express%2013752%20Research%20Boulevard%20Austin%20TX%2078750" target="_blank">Find the Food Truck</a></div><div class="trust-row"><div class="trust-card"><strong>100% Halal</strong><small>Quality ingredients</small></div><div class="trust-card"><strong>Street Food</strong><small>Fast & filling</small></div><div class="trust-card"><strong>⭐ 4.9 / 5 Rating</strong><small>Based on 52 Google reviews</small></div></div></div><div class="hero-card"><div class="food-photo"><div class="photo-label"><h3>Shawarma, kebab, plov & dumplings</h3><p>Fresh, hearty halal meals with bold spices and warm hospitality.</p></div></div></div>
+        <div class="info-card">
+          <h3>Service Options</h3>
+          <ul>
+            <li>✔ Curbside pickup</li>
+            <li>✔ No-contact delivery</li>
+            <li>✔ Delivery</li>
+            <li>✔ Takeout</li>
+            <li>✖ Dine-in not available</li>
+          </ul>
+          <br>
+          <h3>Payments</h3>
+          <ul>
+            <li>✔ Credit cards accepted</li>
+          </ul>
+          <br>
+          <h3>Parking</h3>
+          <ul>
+            <li>✔ Free parking garage</li>
+            <li>✔ Free parking lot</li>
+            <li>✔ On-site parking</li>
+            <li>✔ Usually plenty of parking</li>
+          </ul>
+        </div>
+      </div></section>
+    <section id="menu"><div class="container"><div class="section-head center"><h2>Full Menu</h2><p>Official menu from Pamir Halal Express.</p></div><div class="menu-grid">
+
+<div class="menu-card"><div class="icon">🍖</div><h3>Kazan Kebab</h3><p>Traditional Central Asian kebab dish.</p><span class="price">$14.99</span></div>
+
+<div class="menu-card"><div class="icon">🍚</div><h3>Plov</h3><p>Rice dish with carrots, meat, and spices.</p><span class="price">$14.99</span></div>
+
+<div class="menu-card"><div class="icon">🫓</div><h3>Qurutob (with meat)</h3><p>Flatbread with yogurt sauce, vegetables, and meat.</p><span class="price">$16.99</span></div>
+
+<div class="menu-card"><div class="icon">🥗</div><h3>Qurutob (Vegetarian)</h3><p>Flatbread with yogurt sauce and vegetables.</p><span class="price">$14.99</span></div>
+
+<div class="menu-card"><div class="icon">🥟</div><h3>Manti</h3><p>Steamed dumplings filled with seasoned meat.</p><span class="price">$14.99</span></div>
+
+<div class="menu-card"><div class="icon">🌯</div><h3>Shawarma Wrap</h3><p>Fresh shawarma wrapped with vegetables and sauce.</p><span class="price">$11.99</span></div>
+
+<div class="menu-card"><div class="icon">🥐</div><h3>Sambusa</h3><p>1 for $3.99 or 3 for $9.99</p><span class="price">$3.99 / 3 for $9.99</span></div>
+
+<div class="menu-card"><div class="icon">🍲</div><h3>Shurbo</h3><p>Traditional beef soup.</p><span class="price">$9.99</span></div>
+
+<div class="menu-card"><div class="icon">🥤</div><h3>Drinks</h3><p>Hot Tea $1.99 • Ayran $2.99 • Olipop $2.99 • Pepsi / Coke / Water $1.99</p><span class="price">$1.99–$2.99</span></div>
+
+</div></div></section>
+    <section id="about"><div class="container"><div class="feature"><div><h2>Food that feels like home.</h2><p>Pamir Halal Express is a food truck bringing the rich flavors of Central Asia and the Middle East to the streets of Texas. The mission is simple: serve fresh, authentic halal dishes that make every meal memorable.</p></div><div class="feature-list"><div class="feature-item">🥘 Inspired by the traditions of the Pamir mountains</div><div class="feature-item">🌶️ Bold spices and hearty street-food favorites</div><div class="feature-item">🤝 Fast, friendly service with warm hospitality</div><div class="feature-item">👨‍👩‍👧 Great for a quick bite or family meal</div></div></div></div></section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Customer Reviews</h2>
+          <p>Rated <strong>4.9 out of 5 stars</strong> based on 52 Google reviews.</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>⭐️⭐️⭐️⭐️⭐️</h3>
+            <p>"Amazing food and great service. The shawarma is one of the best in Austin."</p>
+            <span class="price">— Google Customer</span>
+          </div>
+          <div class="menu-card">
+            <h3>⭐️⭐️⭐️⭐️⭐️</h3>
+            <p>"Very friendly staff and authentic flavors. Highly recommend the plov and manti."</p>
+            <span class="price">— Google Customer</span>
+          </div>
+          <div class="menu-card">
+            <h3>⭐️⭐️⭐️⭐️⭐️</h3>
+            <p>"Great halal food truck with generous portions and fast service."</p>
+            <span class="price">— Google Customer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours"><div class="container info-grid"><div class="info-card"><h3>Hours</h3><p>Hours based on the Google listing:</p><ul><li>Sunday: 11AM–10PM</li><li>Monday: Closed</li><li>Tuesday: 11AM–2PM & 4PM–9PM</li><li>Wednesday: 11AM–2PM & 4PM–9PM</li><li>Thursday: 11AM–2PM & 4PM–9PM</li><li>Friday: 11AM–10PM</li><li>Saturday: 11AM–10PM</li></ul></div><div class="info-card" id="visit"><h3>Visit the Food Truck</h3><p><strong>Pamir Halal Express</strong><br>13752 Research Boulevard<br>Austin, TX 78750<br><strong>Phone:</strong> <a href="tel:15122992024">(512) 299-2024</a></p><br><p>Stop by for halal Central Asian and Middle Eastern street food, or use the directions button to find the truck on Google Maps.</p><br><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Pamir%20Halal%20Express%2013752%20Research%20Boulevard%20Austin%20TX%2078750" target="_blank">Open in Google Maps</a></div></div></section>
+    <section><div class="container"><div class="cta"><h2>Hungry for something fresh?</h2><p>Come taste shawarma, plov, manti, sambusa, kebab, tea, and other halal favorites from Pamir Halal Express in Austin.</p><a class="btn" href="#menu">See the Menu</a></div></div></section>
+  </main>
+  <footer><div class="container"><span>© 2026 Pamir Halal Express. All rights reserved.</span><span>Made for a local Austin halal food truck.</span></div></footer>
+</body>
+</html>
